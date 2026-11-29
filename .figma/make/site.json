@@ -1,0 +1,10 @@
+{
+  "description": "قيّم جاهزيتك لوظائف تصميم UX/UI في السعودية، واكتشف فجوات مهاراتك واحصل على خطة عملية لتطويرها قبل التقديم.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
